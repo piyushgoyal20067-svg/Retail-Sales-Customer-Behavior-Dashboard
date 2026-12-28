@@ -64,8 +64,8 @@ To turn cleaned, SQL-verified retail transaction data into a sleek, two-page dec
 
 ## 6. Screenshots / Demos
 *(Attach your two Power BI dashboard screenshots here)*
-* **Page 1: Executive Sales Overview** (`Overview` tab)
-* **Page 2: Gender & Category Breakdown** (`Gender and Category` tab)
+* **Page 1: Executive Sales Overview** : https://github.com/piyushgoyal20067-svg/Retail-Sales-Customer-Behavior-Dashboard/blob/main/Screenshot%20of%20Dashboard%20page%201.png
+* **Page 2: Gender & Category Breakdown** 
 ```[cite: 8, 9]
 
 One small polish tip before you post the Page 1 screenshot to GitHub: on the **Avg Review Rating by Age Group** chart, the y-axis currently displays **`Sum of review_rating`** (`3,600–4,000`) instead of **`Average`**—switching that aggregation to **Average** will make the chart match its title accurately[cite: 8].
