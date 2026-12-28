@@ -1,7 +1,7 @@
-# Retail Sales & Customer Behavior Dashboard
+# Sales Intelligence: Customer Purchasing & Behavior Dashboard
 
 ## 1. Project Title / Headline
-**Retail Sales & Customer Behavior Dashboard**
+**Sales Intelligence: Customer Purchasing & Behavior Dashboard**
 A dynamic, interactive Power BI report designed to analyze retail sales performance, payment preferences, seasonal trends, and customer demographics—backed by a Python and SQL data-preparation pipeline to help teams understand purchasing behavior across age groups and product categories.
 
 ---
@@ -44,4 +44,28 @@ To turn cleaned, SQL-verified retail transaction data into a sleek, two-page dec
 ### Walkthrough of Key Visuals
 * **Page 1 — Executive Sales Overview:**
   * **Executive KPI Cards:** High-level summary tracking Total Sales (`₹233K`), Avg Purchase Amount (`₹60`), Avg Review Rating (`3.75`), Average Age (`44`), and Total Customers (`4K`).
-  * **Payment Method Share (
+  * **Payment Method Share (Donut Chart):** Displays a balanced payment distribution across `PayPal` (17.36%), `Credit Card` (17%), `Cash` (17.18%), `Debit Card` (16.31%), `Venmo` (16%), and `Bank Transfer` (15.69%).
+  * **Total Sales by Season (Column Chart):** Compares seasonal revenue performance, showing steady demand across `Fall`, `Spring`, `Winter`, and `Summer` (around ₹56K–₹60K per season).
+  * **Avg Review Rating by Age Group (Area/Line Chart):** Compares review rating volume across customer age segments from `Young_Adult` through `Middle_Aged`, `Senior`, and `Adult`.
+
+* **Page 2 — Gender & Category Breakdown:**
+  * **Purchase Amount Distribution by Age Group (Bar Chart):** Highlights highly consistent average ticket sizes across cohorts (`Young_Adult` and `Middle_Aged` at `60`, `Adult` and `Senior` at `59`).
+  * **Sales by Category (Column Chart):** Ranks revenue by product line—led by `Clothing` (`₹0.10M`), followed by `Accessories` (`₹0.07M`), `Footwear` (`₹0.04M`), and `Outerwear` (`₹0.02M`).
+  * **Sales by Frequency of Purchases (Line Chart):** Tracks revenue contribution by buying cadence, peaking at `Every 3 Months` (`23.5K`), `Quarterly` (`23.3K`), and `Annually` (`23.3K`), ahead of `Weekly` (`21.8K`) and `Monthly` (`21.7K`).
+  * **Sales by Age Group (Pie Chart) & Total Customer by Age Group (Donut Chart):** Illustrates revenue and customer distribution across demographics—led closely by `Young_Adult` (`42K` / `26.6%` of sales and `26.36%` of customers), `Middle_Aged` (`39K` / `24.95%`), `Senior` (`38K` / `24.24%`), and `Adult` (`38K` / `24.21%`).
+
+### Business Impact & Insights
+* **Category Inventory Focus:** `Clothing` (`₹0.10M`) and `Accessories` (`₹0.07M`) account for the vast majority of sales, supporting prioritized merchandising, bundling, and stock allocation over `Outerwear` (`₹0.02M`).
+* **Demographic Parity & Targeting:** Customer counts and average spend (`₹59–₹60`) are evenly distributed across all four age cohorts, with `Young_Adult` slightly leading in total revenue (`26.6%`)—allowing balanced, multi-generational marketing campaigns.
+* **Payment Friction Removal:** With all six payment methods holding nearly equal shares (`15.69%–17.36%`), maintaining seamless support across both digital wallets (`PayPal`, `Venmo`) and traditional methods (`Credit/Debit Card`, `Cash`, `Bank Transfer`) prevents checkout drop-off.
+* **Retention Cadence Optimization:** Higher sales from `Every 3 Months` and `Quarterly` shoppers (`23.3K–23.5K`) suggest well-timed seasonal promotions can effectively re-engage repeat buyers.
+
+---
+
+## 6. Screenshots / Demos
+*(Attach your two Power BI dashboard screenshots here)*
+* **Page 1: Executive Sales Overview** (`Overview` tab)
+* **Page 2: Gender & Category Breakdown** (`Gender and Category` tab)
+```[cite: 8, 9]
+
+One small polish tip before you post the Page 1 screenshot to GitHub: on the **Avg Review Rating by Age Group** chart, the y-axis currently displays **`Sum of review_rating`** (`3,600–4,000`) instead of **`Average`**—switching that aggregation to **Average** will make the chart match its title accurately[cite: 8].
